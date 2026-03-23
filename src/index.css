@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-bitcount: 'Bitcount Prop Single', monospace;
+}
+
+body { 
+  font-family: 'Bitcount Prop Single', monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: #000;
+  color: #FFD700;
+}
+
+.led-bg {
+  background-color: #0a0a0a;
+  background-image: 
+    radial-gradient(#1a1a1a 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+.text-shadow-glow {
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
