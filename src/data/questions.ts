@@ -10,22 +10,20 @@ export interface Question {
 
 export const questions: Question[] = [
  {
-    question: "Podaj najpopularniejszy przykład grupy niespołecznej z życia codziennego:",
+    question: "Najpopularniejszy przykład grupy niespołecznej z życia codziennego:",
     answers:[
-      { text: "PASAŻEROWIE W WINDZIE", points: 35 },
-      { text: "LUDZIE NA PRZYSTANKU", points: 25 },
-      { text: "WIDZOWIE W KINIE", points: 20 },
-      { text: "KOLEJKA DO KASY", points: 15 },
-      { text: "PRZECHODNIE NA ULICY", points: 5 }
+      { text: "WIDZOWIE W KINIE", points: 35 },
+      { text: "PASAŻEROWIE W WINDZIE", points: 25 },
+      { text: "LUDZIE NA PRZYSTANKU", points: 20 },
+      { text: "KOLEJKA DO KASY", points: 20 },
     ]
   },
   {
-    question: "NEGATYWNE SKUTKI (Zagrożenia płynące z obecności innych):",
+    question: "Dlaczego obecność innych nas pobudza:",
     answers:[
-      { text: "Spadek wydajności i paraliż w zadaniach trudnych", points: 35 },
-      { text: "Efekt widza / Rozproszenie odpowiedzialnościY", points: 35 },
-      { text: "Próżniactwo społeczne / Efekt Ringelmanna", points: 20 },
-      { text: "Negatywna deindywiduacja", points: 10 },
+      { text: "Ostrożność", points: 35 },
+      { text: "Ocenianie przez innych", points: 35 },
+      { text: "Rozproszenie", points: 30 },
     ]
   }
 ];
